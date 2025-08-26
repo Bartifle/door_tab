@@ -1,0 +1,11 @@
+{
+  "sensitivity": 80,
+  "roi": [
+    180,
+    10,
+    40,
+    240
+  ],
+  "cooldown": 2,
+  "debug": false
+}
